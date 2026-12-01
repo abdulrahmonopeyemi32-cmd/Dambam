@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Gill sans MT;
+    background-image: url(download\ \(3\).jpg);
+}
+nav{
+    display: flex;
+}
+.logo img{
+    width: 50px;
+}
+span{
+    font-family: cooper black;
+    color: purple;
+}

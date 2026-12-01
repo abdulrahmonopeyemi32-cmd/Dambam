@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Lucida Sans;
+    color: black;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+}
+.logo img{
+    width: 150px;
+}
+button{
+    background-color: blue;
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 25px;
+    margin-right: 20px;
+    font-weight: 900;
+    cursor: pointer;
+}
+.pim{
+    background-color: white;
+    color: black;
+    padding: 12px;
+    border: none;
+    border-radius: 15px;
+    margin-right: 20px;
+    font-weight: 900;
+    cursor: pointer;
+}
+main{
+    font-family: Gill sans MT;
+}
+h3{
+    margin: 180px 20px 20px 500px;
+    background: lightblue;
+    padding: 10px;
+    width: 260px;
+    border-radius: 12px;
+    color: blue;
+}
+h1{
+    padding-left: 500px;
+    padding-bottom: 20px;
+    font-size: 50px;
+    font-family: cooper black;
+}
+p{
+    padding-left: 500px;
+}
+input{
+    margin-left: 500px;
+    width: 400px;
+    height: 20px;
+    border-radius: 15px;
+    border: 2px solid gray;
+    background-color: transparent;
+    padding: 10px;
+}
+@media screen and (max-width: 700px) {
+
+    main{
+        margin-left: 10px;
+    }
+
+    .logo{
+        font-size: 18px;
+    }
+    h1 {
+        margin-left: -450px;
+        font-size: 40px;
+    }
+
+    p {
+        margin-left: -450px;
+    }
+
+    input {
+        width: 300px;
+        height: 20px;
+        margin-left: 50px;
+    }
+
+    .btn {
+        margin-left: 50px;
+        margin-top: 10px;
+    }
+    h3 {
+        margin-left: 50px;
+        margin-top: 50px;
+}
+}
